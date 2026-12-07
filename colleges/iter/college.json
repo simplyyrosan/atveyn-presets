@@ -1,0 +1,47 @@
+{
+  "collegeId": "iter",
+  "collegeName": "ITER (SOA University)",
+  "shortName": "ITER",
+  "location": "Bhubaneswar, Odisha",
+  "departments": [
+    {
+      "departmentId": "cse",
+      "departmentName": "Computer Science & Engineering",
+      "courses": [
+        "B.Tech CSE",
+        "B.Tech CSE (AI & ML)"
+      ],
+      "semesters": [
+        3
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "presetId": "iter-cse-aiml-3a",
+      "title": "ITER CSE (AI & ML) - Sem 3 (Sec 3A)",
+      "departmentId": "cse",
+      "departmentName": "Computer Science & Engineering",
+      "course": "B.Tech CSE (AI & ML)",
+      "semester": 3,
+      "section": "3A",
+      "path": "colleges/iter/cse/semester-3/cse-aiml-3a.json",
+      "subjectCount": 6,
+      "classCount": 14,
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "presetId": "iter-cse-core-3b",
+      "title": "ITER CSE Core - Sem 3 (Sec 3B)",
+      "departmentId": "cse",
+      "departmentName": "Computer Science & Engineering",
+      "course": "B.Tech CSE",
+      "semester": 3,
+      "section": "3B",
+      "path": "colleges/iter/cse/semester-3/cse-core-3b.json",
+      "subjectCount": 5,
+      "classCount": 12,
+      "updatedAt": "2026-12-07"
+    }
+  ]
+}

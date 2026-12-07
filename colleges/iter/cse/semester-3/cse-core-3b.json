@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "presetId": "iter-cse-core-3b",
+  "title": "ITER CSE Core - Sem 3 (Sec 3B)",
+  "collegeId": "iter",
+  "collegeName": "ITER (SOA University)",
+  "departmentId": "cse",
+  "departmentName": "Computer Science & Engineering",
+  "course": "B.Tech CSE",
+  "semester": 3,
+  "section": "3B",
+  "updatedAt": "2026-12-07",
+  "author": "simplyyrosan",
+  "subjects": [
+    { "code": "DSA", "name": "Data Structures & Algorithms", "colorHex": "#7059FE", "targetAttendancePercentage": 75 },
+    { "code": "COA", "name": "Computer Organization & Architecture", "colorHex": "#06B6D4", "targetAttendancePercentage": 75 },
+    { "code": "DM", "name": "Discrete Mathematics", "colorHex": "#10B981", "targetAttendancePercentage": 75 },
+    { "code": "JAVA", "name": "Java Programming", "colorHex": "#F59E0B", "targetAttendancePercentage": 75 },
+    { "code": "OB", "name": "Organizational Behavior", "colorHex": "#EC4899", "targetAttendancePercentage": 75 }
+  ],
+  "schedule": [
+    { "subjectCode": "DSA", "dayOfWeek": 1, "startTime": "08:00", "endTime": "09:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "COA", "dayOfWeek": 1, "startTime": "09:00", "endTime": "10:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "DM", "dayOfWeek": 1, "startTime": "11:00", "endTime": "12:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "JAVA", "dayOfWeek": 2, "startTime": "10:00", "endTime": "12:00", "room": "C-102", "type": "LAB" },
+    { "subjectCode": "OB", "dayOfWeek": 2, "startTime": "12:00", "endTime": "13:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "DSA", "dayOfWeek": 3, "startTime": "09:00", "endTime": "11:00", "room": "C-105", "type": "LAB" },
+    { "subjectCode": "COA", "dayOfWeek": 3, "startTime": "11:00", "endTime": "12:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "DM", "dayOfWeek": 4, "startTime": "10:00", "endTime": "11:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "JAVA", "dayOfWeek": 4, "startTime": "11:00", "endTime": "12:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "OB", "dayOfWeek": 5, "startTime": "09:00", "endTime": "10:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "DSA", "dayOfWeek": 5, "startTime": "10:00", "endTime": "11:00", "room": "E-101", "type": "LECTURE" },
+    { "subjectCode": "DM", "dayOfWeek": 5, "startTime": "12:00", "endTime": "13:00", "room": "E-101", "type": "TUTORIAL" }
+  ]
+}

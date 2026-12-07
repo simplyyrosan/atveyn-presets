@@ -1,0 +1,24 @@
+name: Validate Community Presets PR
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'colleges/**'
+      - 'schema/**'
+      - 'scripts/**'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate all presets against schema & rules
+        run: node scripts/validate-presets.mjs

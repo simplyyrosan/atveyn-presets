@@ -1,0 +1,33 @@
+{
+  "collegeId": "kiit",
+  "collegeName": "KIIT University",
+  "shortName": "KIIT",
+  "location": "Bhubaneswar, Odisha",
+  "departments": [
+    {
+      "departmentId": "cse",
+      "departmentName": "School of Computer Engineering",
+      "courses": [
+        "B.Tech CSE"
+      ],
+      "semesters": [
+        3
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "presetId": "kiit-cse-3a",
+      "title": "KIIT B.Tech CSE - Sem 3 (Sec CSE-01)",
+      "departmentId": "cse",
+      "departmentName": "School of Computer Engineering",
+      "course": "B.Tech CSE",
+      "semester": 3,
+      "section": "CSE-01",
+      "path": "colleges/kiit/cse/semester-3/cse-3a.json",
+      "subjectCount": 5,
+      "classCount": 10,
+      "updatedAt": "2026-12-07"
+    }
+  ]
+}

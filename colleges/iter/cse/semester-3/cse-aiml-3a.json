@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "presetId": "iter-cse-aiml-3a",
+  "title": "ITER CSE (AI & ML) - Sem 3 (Sec 3A)",
+  "collegeId": "iter",
+  "collegeName": "ITER (SOA University)",
+  "departmentId": "cse",
+  "departmentName": "Computer Science & Engineering",
+  "course": "B.Tech CSE (AI & ML)",
+  "semester": 3,
+  "section": "3A",
+  "updatedAt": "2026-12-07",
+  "author": "simplyyrosan",
+  "subjects": [
+    { "code": "DSA", "name": "Data Structures & Algorithms", "colorHex": "#7059FE", "targetAttendancePercentage": 75 },
+    { "code": "DLD", "name": "Digital Logic Design", "colorHex": "#06B6D4", "targetAttendancePercentage": 75 },
+    { "code": "PS", "name": "Probability & Statistics", "colorHex": "#10B981", "targetAttendancePercentage": 75 },
+    { "code": "AIML", "name": "Foundations of AI & ML", "colorHex": "#F59E0B", "targetAttendancePercentage": 75 },
+    { "code": "OOP", "name": "Object Oriented Programming", "colorHex": "#EC4899", "targetAttendancePercentage": 75 },
+    { "code": "IM", "name": "Introduction to Microeconomics", "colorHex": "#8B5CF6", "targetAttendancePercentage": 75 }
+  ],
+  "schedule": [
+    { "subjectCode": "DSA", "dayOfWeek": 1, "startTime": "09:00", "endTime": "10:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "DLD", "dayOfWeek": 1, "startTime": "10:00", "endTime": "11:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "PS", "dayOfWeek": 1, "startTime": "11:00", "endTime": "12:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "AIML", "dayOfWeek": 1, "startTime": "12:00", "endTime": "13:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "DSA", "dayOfWeek": 2, "startTime": "09:00", "endTime": "11:00", "room": "C-104", "type": "LAB" },
+    { "subjectCode": "OOP", "dayOfWeek": 2, "startTime": "11:00", "endTime": "12:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "IM", "dayOfWeek": 2, "startTime": "14:00", "endTime": "15:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "PS", "dayOfWeek": 3, "startTime": "10:00", "endTime": "11:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "DLD", "dayOfWeek": 3, "startTime": "11:00", "endTime": "13:00", "room": "E-009", "type": "LAB" },
+    { "subjectCode": "AIML", "dayOfWeek": 4, "startTime": "09:00", "endTime": "10:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "OOP", "dayOfWeek": 4, "startTime": "10:00", "endTime": "12:00", "room": "C-201", "type": "LAB" },
+    { "subjectCode": "IM", "dayOfWeek": 5, "startTime": "09:00", "endTime": "10:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "DSA", "dayOfWeek": 5, "startTime": "11:00", "endTime": "12:00", "room": "E-222", "type": "LECTURE" },
+    { "subjectCode": "PS", "dayOfWeek": 5, "startTime": "12:00", "endTime": "13:00", "room": "E-222", "type": "TUTORIAL" }
+  ]
+}

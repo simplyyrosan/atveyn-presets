@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07",
+  "totalPresets": 3,
+  "colleges": [
+    {
+      "collegeId": "iter",
+      "collegeName": "ITER (SOA University)",
+      "shortName": "ITER",
+      "location": "Bhubaneswar, Odisha",
+      "metadataPath": "colleges/iter/college.json",
+      "departments": [
+        "cse"
+      ],
+      "semesters": [
+        3
+      ],
+      "presetCount": 2
+    },
+    {
+      "collegeId": "kiit",
+      "collegeName": "KIIT University",
+      "shortName": "KIIT",
+      "location": "Bhubaneswar, Odisha",
+      "metadataPath": "colleges/kiit/college.json",
+      "departments": [
+        "cse"
+      ],
+      "semesters": [
+        3
+      ],
+      "presetCount": 1
+    }
+  ],
+  "presetIndex": [
+    {
+      "presetId": "iter-cse-aiml-3a",
+      "collegeId": "iter",
+      "collegeName": "ITER (SOA University)",
+      "path": "colleges/iter/cse/semester-3/cse-aiml-3a.json"
+    },
+    {
+      "presetId": "iter-cse-core-3b",
+      "collegeId": "iter",
+      "collegeName": "ITER (SOA University)",
+      "path": "colleges/iter/cse/semester-3/cse-core-3b.json"
+    },
+    {
+      "presetId": "kiit-cse-3a",
+      "collegeId": "kiit",
+      "collegeName": "KIIT University",
+      "path": "colleges/kiit/cse/semester-3/cse-3a.json"
+    }
+  ]
+}

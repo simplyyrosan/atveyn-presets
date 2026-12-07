@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "presetId": "kiit-cse-3a",
+  "title": "KIIT B.Tech CSE - Sem 3 (Sec CSE-01)",
+  "collegeId": "kiit",
+  "collegeName": "KIIT University",
+  "departmentId": "cse",
+  "departmentName": "School of Computer Engineering",
+  "course": "B.Tech CSE",
+  "semester": 3,
+  "section": "CSE-01",
+  "updatedAt": "2026-12-07",
+  "author": "simplyyrosan",
+  "subjects": [
+    { "code": "CS2001", "name": "Data Structures", "colorHex": "#7059FE", "targetAttendancePercentage": 75 },
+    { "code": "EC2011", "name": "Digital Systems Design", "colorHex": "#06B6D4", "targetAttendancePercentage": 75 },
+    { "code": "MA2003", "name": "Probability & Statistics", "colorHex": "#10B981", "targetAttendancePercentage": 75 },
+    { "code": "CS2003", "name": "Automata Theory", "colorHex": "#F59E0B", "targetAttendancePercentage": 75 },
+    { "code": "HS2002", "name": "Engineering Economics", "colorHex": "#EC4899", "targetAttendancePercentage": 75 }
+  ],
+  "schedule": [
+    { "subjectCode": "CS2001", "dayOfWeek": 1, "startTime": "08:00", "endTime": "09:00", "room": "C-12", "type": "LECTURE" },
+    { "subjectCode": "EC2011", "dayOfWeek": 1, "startTime": "09:00", "endTime": "10:00", "room": "C-12", "type": "LECTURE" },
+    { "subjectCode": "MA2003", "dayOfWeek": 2, "startTime": "10:00", "endTime": "11:00", "room": "C-12", "type": "LECTURE" },
+    { "subjectCode": "CS2001", "dayOfWeek": 2, "startTime": "11:00", "endTime": "13:00", "room": "LAB-3", "type": "LAB" },
+    { "subjectCode": "CS2003", "dayOfWeek": 3, "startTime": "09:00", "endTime": "10:00", "room": "C-12", "type": "LECTURE" },
+    { "subjectCode": "HS2002", "dayOfWeek": 3, "startTime": "11:00", "endTime": "12:00", "room": "C-12", "type": "LECTURE" },
+    { "subjectCode": "EC2011", "dayOfWeek": 4, "startTime": "10:00", "endTime": "12:00", "room": "VLSI-1", "type": "LAB" },
+    { "subjectCode": "MA2003", "dayOfWeek": 4, "startTime": "12:00", "endTime": "13:00", "room": "C-12", "type": "LECTURE" },
+    { "subjectCode": "CS2003", "dayOfWeek": 5, "startTime": "09:00", "endTime": "10:00", "room": "C-12", "type": "LECTURE" },
+    { "subjectCode": "HS2002", "dayOfWeek": 5, "startTime": "10:00", "endTime": "11:00", "room": "C-12", "type": "LECTURE" }
+  ]
+}
